@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0088-merge-sorted-array](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0268-missing-number) |
 ## Sorting
 |  |
