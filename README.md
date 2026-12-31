@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0704-binary-search) |
+| [1572-matrix-diagonal-sum](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/3691-maximum-total-subarray-value-ii) |
 ## Greedy
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
+| [1572-matrix-diagonal-sum](https://github.com/KaustubhKashyap/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Binary Search
 |  |
 | ------- |
